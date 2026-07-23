@@ -158,3 +158,42 @@ a{
     .btn-primary:hover {
         transform: translateY(-2px);
     }
+
+    /* Section Skill*/
+    .skill-grid {
+        display: flex;
+        margin-top:32px;
+        gap: 24px ;
+        flex-wrap: wrap;
+
+    }
+
+    .skill-card {
+        flex: 1;
+        min-width: 200px;
+        background-color: var(--bg-elevated);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 24px;
+    }
+
+    .skill-tag {
+        background: rgba(100, 255, 218, 0.1);
+        color: var(--accent);
+        font-family: var(--font-mono);
+        font-size: 12px;
+        padding: 4px 10px;
+        border-radius: 20px;
+    }
+
+    .skill-card h3 {
+        margin: 16px 0 8px;
+        font-size: 18px;
+    }
+
+    .skill-card p {
+        color: var(--text-muted);
+        font-size: 14px;
+    }
+
+    
